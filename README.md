@@ -10,7 +10,7 @@
   <img alt="iOS" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fphoenixyyz.github.io%2Fsigdeck-altstore%2Fsource.json&query=%24.apps%5B0%5D.versions%5B0%5D.minOSVersion&label=iOS&suffix=%2B&color=33ff66&labelColor=111111">
 </p>
 
-An iPhone toolkit for reading sensors and diagnosing networks, with a black console look. No accounts, analytics or ads, and nothing leaves the phone unless you export it.
+An iPhone toolkit for reading sensors and diagnosing networks.
 
 ## Features
 
