@@ -1,0 +1,45 @@
+{
+  "name": "SigDeck",
+  "apps": [
+    {
+      "name": "SigDeck",
+      "bundleIdentifier": "com.phoenixonezero.sigdeck",
+      "developerName": "phoenix_one",
+      "subtitle": "Sensor, hardware and network diagnostics.",
+      "localizedDescription": "SigDeck is a sensor, hardware and network diagnostic toolkit with a black console look.\n\nMotion, field, environment, location, vision, audio and system sensors; a Bluetooth LE scanner, radar and waterfall; ping, traceroute, port scan, LAN discovery, IPv6, DNS and DNSSEC tools; TLS and HTTP inspectors; and a scored, evidence-based website security audit.\n\nNo accounts, analytics, ads or tracking. Results stay on the phone. Network tools are for networks and systems you own or are allowed to test.",
+      "iconURL": "https://phoenixyyz.github.io/sigdeck-altstore/icon.png",
+      "tintColor": "#33FF66",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "SigDeck lists nearby Bluetooth LE devices from their public advertisements. It never connects to them.",
+          "NSCameraUsageDescription": "SigDeck uses the cameras for the LiDAR depth view, the TrueDepth view and the light meter. Nothing is recorded unless you save a snapshot.",
+          "NSLocalNetworkUsageDescription": "SigDeck finds devices, open ports and web servers on your local network for discovery and auditing. Results stay on this phone.",
+          "NSLocationWhenInUseUsageDescription": "SigDeck uses your location to show GPS and compass readings.",
+          "NSMicrophoneUsageDescription": "SigDeck uses the microphone to measure sound level and frequency. Audio is never recorded or stored.",
+          "NSMotionUsageDescription": "SigDeck reads motion sensors to show live readings."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "3",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/phoenixyyz/sigdeck-altstore/releases/download/v1.1.0-3/SigDeck.ipa",
+          "size": 9496854,
+          "minOSVersion": "16.4",
+          "localizedDescription": "Website audit with scored, evidence-based security reports. Security hardening: public-address scope checks, confidence ratings, INCOMPLETE grades, optional lookups off by default, STOP cancels network work, encrypted storage."
+        }
+      ]
+    }
+  ],
+  "subtitle": "Sensor and network diagnostics",
+  "description": "The SigDeck source.",
+  "iconURL": "https://phoenixyyz.github.io/sigdeck-altstore/icon.png",
+  "website": "https://phoenixyyz.github.io/sigdeck-altstore",
+  "tintColor": "#33FF66",
+  "featuredApps": [
+    "com.phoenixonezero.sigdeck"
+  ]
+}
